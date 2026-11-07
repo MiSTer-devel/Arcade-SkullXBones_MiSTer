@@ -56,7 +56,10 @@ display refuses to lock, that is the first thing to check.
 
 ## Installation
 
-1. Copy `releases/SkullXBones_YYYYMMDD.rbf` to `_Arcade/cores/` on the SD card.
+1. Copy `releases/Arcade-SkullXBones_YYYYMMDD.rbf` to `_Arcade/cores/` on the SD
+   card. The MiSTer distribution drops the `Arcade-` prefix when it installs the
+   core; for a manual install, rename it to `SkullXBones_YYYYMMDD.rbf` so it
+   matches the `<rbf>SkullXBones</rbf>` the MRAs name.
 2. Copy `releases/SkullXBones.mra` to `_Arcade/`, and any of the MRAs in
    `releases/_alternatives/` you want, keeping the `_alternatives` directory
    structure.
@@ -287,7 +290,8 @@ quartus_sh --flow compile SkullXBones
 ```
 
 The bitstream lands in `output_files/SkullXBones.rbf`, already named for the
-`<rbf>SkullXBones</rbf>` the MRA asks for.
+`<rbf>SkullXBones</rbf>` the MRA asks for. The copy in `releases/` carries
+the MiSTer-devel `Arcade-` prefix and a build date.
 
 Source files are listed in `files.qip`. Add and remove entries by hand; do not
 add files through the Quartus GUI, which rewrites the `.qsf`. `clean.bat`
